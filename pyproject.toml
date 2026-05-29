@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mail-sorter-hackathon"
+version = "0.1.0"
+description = "Rule-based corporate mail sorter for an IT support hackathon"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Hackathon Team" }
+]
+
+[project.scripts]
+mail-sorter = "mail_sorter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
